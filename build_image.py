@@ -187,8 +187,7 @@ TICKER = ("Haiti opens a new public hospital in a triumph over violent gangs  �
           "Pentagon: China recently tested a space weapon  •  Oxford names "
           "\u201cslopaganda\u201d its Word of the Year 2026  •  Brent crude climbs "
           "above $96 a barrel  •  India and the US wrap up three days of trade "
-          "talks  •  Schumer survives a Democratic leadership challenge  •  "
-          "India to build a new generation of nuclear-powered submarines")
+          "talks  •  Schumer survives a Democratic leadership challenge")
 
 
 def render():
